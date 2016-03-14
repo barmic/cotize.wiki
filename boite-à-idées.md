@@ -1,1 +1,1 @@
-- pouvoir modifier les messages de mails de relance
+- pouvoir modifier les messages de mails de relance -> bonne idée ;-)
