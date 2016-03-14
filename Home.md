@@ -1,3 +1,3 @@
 Welcome to the cotize wiki!
 
-[boite à idées]
+[[boite à idées]]
