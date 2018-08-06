@@ -17,3 +17,9 @@ et
 
 sudo docker run -it --rm -v "$(pwd):/usr/src/app" -u "$UID:$GID" -p 3000:3000 node:8-alpine npm "$@"
 ```
+
+Dans le dossier du projet un fichier `source` :
+
+```sh
+PATH="${PWD}/node_modules/.bin:${PATH}"
+```
